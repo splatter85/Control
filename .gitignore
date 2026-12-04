@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+screenshots/
+.env
+.env.*
+*.log
+*.tmp
+.pytest_cache/
+.mypy_cache/
+codex-mcp-snippet.toml
